@@ -104,6 +104,8 @@ pub enum ArtifactSetName {
     DisenchantmentInDeepShadow,
     ScarletProof,
     HeartOfTheFurnace,
+    EpochalAdvent,
+    EmpyreanSojourn,
 }
 
 #[derive(Debug, Clone)]
@@ -462,6 +464,8 @@ impl ArtifactSetName {
             "止于荣礼的缎彩" | "止于妙想成型的锋毫" | "止于宏伟梦醒的时刻" | "止于祝庆的喝礼" | "止于阔步跌坠的灵摆" => Some(ArtifactSetName::DisenchantmentInDeepShadow),
             "感谢你的奉献" | "铭记你的功勋" | "授予你的年华" | "饮尽你的血泪" | "缅怀你的信仰" => Some(ArtifactSetName::ScarletProof),
             "熔铸者的揣度" | "熔铸者的观测" | "熔铸者的计算" | "熔铸者的雅量" | "熔铸者的继志" => Some(ArtifactSetName::HeartOfTheFurnace),
+            "恩典之华" | "承命之翎" | "含信之晷" | "坚贞之盏" | "公义之冕" => Some(ArtifactSetName::EpochalAdvent),
+            "尘露一捻" | "清溪拾羽" | "玉漏眠迟" | "韶景倾杯" | "晴云选冠" => Some(ArtifactSetName::EmpyreanSojourn),
             _ => None,
         }
     }
@@ -771,6 +775,16 @@ impl ArtifactSlot {
             "熔铸者的计算" => Some(ArtifactSlot::Sand),
             "熔铸者的雅量" => Some(ArtifactSlot::Goblet),
             "熔铸者的继志" => Some(ArtifactSlot::Head),
+            "恩典之华" => Some(ArtifactSlot::Flower),
+            "承命之翎" => Some(ArtifactSlot::Feather),
+            "含信之晷" => Some(ArtifactSlot::Sand),
+            "坚贞之盏" => Some(ArtifactSlot::Goblet),
+            "公义之冕" => Some(ArtifactSlot::Head),
+            "尘露一捻" => Some(ArtifactSlot::Flower),
+            "清溪拾羽" => Some(ArtifactSlot::Feather),
+            "玉漏眠迟" => Some(ArtifactSlot::Sand),
+            "韶景倾杯" => Some(ArtifactSlot::Goblet),
+            "晴云选冠" => Some(ArtifactSlot::Head),
             _ => None,
         }
     }
